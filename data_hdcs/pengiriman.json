@@ -1,0 +1,272 @@
+[
+  {
+    "pengiriman_id": "SHP-2024-001",
+    "transaksi_id": "TRX-2024-001",
+    "pelabuhan_asal": "Tanjung Priok",
+    "negara_tujuan": "Korea Selatan",
+    "nomor_kontainer": "MSKU8935224",
+    "berangkat": "2024-11-20",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-002",
+    "transaksi_id": "TRX-2024-002",
+    "pelabuhan_asal": "Tanjung Priok",
+    "negara_tujuan": "Korea Selatan",
+    "nomor_kontainer": "MSKU3551903",
+    "berangkat": "2024-11-27",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-003",
+    "transaksi_id": "TRX-2024-003",
+    "pelabuhan_asal": "Tanjung Perak",
+    "negara_tujuan": "Belanda",
+    "nomor_kontainer": "MSKU9427047",
+    "berangkat": "2024-12-03",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-004",
+    "transaksi_id": "TRX-2024-004",
+    "pelabuhan_asal": "Tanjung Priok",
+    "negara_tujuan": "Jepang",
+    "nomor_kontainer": "MSKU8387112",
+    "berangkat": "2024-11-02",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-005",
+    "transaksi_id": "TRX-2024-005",
+    "pelabuhan_asal": "Tanjung Emas",
+    "negara_tujuan": "Amerika Serikat",
+    "nomor_kontainer": "MSKU1257489",
+    "berangkat": "2024-11-05",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-006",
+    "transaksi_id": "TRX-2024-006",
+    "pelabuhan_asal": "Tanjung Priok",
+    "negara_tujuan": "Korea Selatan",
+    "nomor_kontainer": "MSKU3589751",
+    "berangkat": "2024-10-31",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-007",
+    "transaksi_id": "TRX-2024-007",
+    "pelabuhan_asal": "Tanjung Priok",
+    "negara_tujuan": "Jerman",
+    "nomor_kontainer": "MSKU6680114",
+    "berangkat": "2024-12-05",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-008",
+    "transaksi_id": "TRX-2024-008",
+    "pelabuhan_asal": "Tanjung Emas",
+    "negara_tujuan": "Amerika Serikat",
+    "nomor_kontainer": "MSKU2347467",
+    "berangkat": "2024-11-17",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-009",
+    "transaksi_id": "TRX-2024-009",
+    "pelabuhan_asal": "Tanjung Emas",
+    "negara_tujuan": "Malaysia",
+    "nomor_kontainer": "MSKU7375499",
+    "berangkat": "2024-11-16",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-010",
+    "transaksi_id": "TRX-2024-010",
+    "pelabuhan_asal": "Tanjung Emas",
+    "negara_tujuan": "Korea Selatan",
+    "nomor_kontainer": "MSKU9186400",
+    "berangkat": "2024-11-30",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-011",
+    "transaksi_id": "TRX-2024-011",
+    "pelabuhan_asal": "Tanjung Perak",
+    "negara_tujuan": "Malaysia",
+    "nomor_kontainer": "MSKU2147909",
+    "berangkat": "2024-11-11",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-012",
+    "transaksi_id": "TRX-2024-012",
+    "pelabuhan_asal": "Tanjung Emas",
+    "negara_tujuan": "Korea Selatan",
+    "nomor_kontainer": "MSKU5821419",
+    "berangkat": "2024-11-10",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-013",
+    "transaksi_id": "TRX-2024-013",
+    "pelabuhan_asal": "Tanjung Emas",
+    "negara_tujuan": "Jepang",
+    "nomor_kontainer": "MSKU8280833",
+    "berangkat": "2024-11-02",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-014",
+    "transaksi_id": "TRX-2024-014",
+    "pelabuhan_asal": "Tanjung Emas",
+    "negara_tujuan": "Korea Selatan",
+    "nomor_kontainer": "MSKU2686231",
+    "berangkat": "2024-11-24",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-015",
+    "transaksi_id": "TRX-2024-015",
+    "pelabuhan_asal": "Tanjung Perak",
+    "negara_tujuan": "Korea Selatan",
+    "nomor_kontainer": "MSKU6024207",
+    "berangkat": "2024-10-28",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-016",
+    "transaksi_id": "TRX-2024-016",
+    "pelabuhan_asal": "Tanjung Perak",
+    "negara_tujuan": "Jerman",
+    "nomor_kontainer": "MSKU1941524",
+    "berangkat": "2024-11-14",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-017",
+    "transaksi_id": "TRX-2024-017",
+    "pelabuhan_asal": "Tanjung Priok",
+    "negara_tujuan": "Jerman",
+    "nomor_kontainer": "MSKU8225725",
+    "berangkat": "2024-11-05",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-018",
+    "transaksi_id": "TRX-2024-018",
+    "pelabuhan_asal": "Tanjung Perak",
+    "negara_tujuan": "Malaysia",
+    "nomor_kontainer": "MSKU7913081",
+    "berangkat": "2024-12-02",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-019",
+    "transaksi_id": "TRX-2024-019",
+    "pelabuhan_asal": "Tanjung Emas",
+    "negara_tujuan": "Belanda",
+    "nomor_kontainer": "MSKU3851852",
+    "berangkat": "2024-11-07",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-020",
+    "transaksi_id": "TRX-2024-020",
+    "pelabuhan_asal": "Tanjung Perak",
+    "negara_tujuan": "Malaysia",
+    "nomor_kontainer": "MSKU7418028",
+    "berangkat": "2024-12-05",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-021",
+    "transaksi_id": "TRX-2024-021",
+    "pelabuhan_asal": "Tanjung Emas",
+    "negara_tujuan": "Belanda",
+    "nomor_kontainer": "MSKU9349470",
+    "berangkat": "2024-12-03",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-022",
+    "transaksi_id": "TRX-2024-022",
+    "pelabuhan_asal": "Tanjung Perak",
+    "negara_tujuan": "Belanda",
+    "nomor_kontainer": "MSKU8736811",
+    "berangkat": "2024-12-06",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-023",
+    "transaksi_id": "TRX-2024-023",
+    "pelabuhan_asal": "Tanjung Priok",
+    "negara_tujuan": "Amerika Serikat",
+    "nomor_kontainer": "MSKU5283671",
+    "berangkat": "2024-10-27",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-024",
+    "transaksi_id": "TRX-2024-024",
+    "pelabuhan_asal": "Tanjung Priok",
+    "negara_tujuan": "Jerman",
+    "nomor_kontainer": "MSKU3650391",
+    "berangkat": "2024-10-31",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-025",
+    "transaksi_id": "TRX-2024-025",
+    "pelabuhan_asal": "Tanjung Priok",
+    "negara_tujuan": "Jerman",
+    "nomor_kontainer": "MSKU6018975",
+    "berangkat": "2024-12-06",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-026",
+    "transaksi_id": "TRX-2024-026",
+    "pelabuhan_asal": "Tanjung Priok",
+    "negara_tujuan": "Korea Selatan",
+    "nomor_kontainer": "MSKU5195951",
+    "berangkat": "2024-11-25",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-027",
+    "transaksi_id": "TRX-2024-027",
+    "pelabuhan_asal": "Tanjung Priok",
+    "negara_tujuan": "Belanda",
+    "nomor_kontainer": "MSKU7454081",
+    "berangkat": "2024-11-26",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-028",
+    "transaksi_id": "TRX-2024-028",
+    "pelabuhan_asal": "Tanjung Perak",
+    "negara_tujuan": "Belanda",
+    "nomor_kontainer": "MSKU7398231",
+    "berangkat": "2024-12-02",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-029",
+    "transaksi_id": "TRX-2024-029",
+    "pelabuhan_asal": "Tanjung Priok",
+    "negara_tujuan": "Malaysia",
+    "nomor_kontainer": "MSKU5963914",
+    "berangkat": "2024-11-14",
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengiriman_id": "SHP-2024-030",
+    "transaksi_id": "TRX-2024-030",
+    "pelabuhan_asal": "Tanjung Perak",
+    "negara_tujuan": "Korea Selatan",
+    "nomor_kontainer": "MSKU7640518",
+    "berangkat": "2024-11-13",
+    "hdcs_version": "1.0"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "pengujian_id": "TST-2024-001",
+    "pengolahan_id": "PRC-2024-001",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 897,
+    "kadar_abu_bp": 346,
+    "angka_lempeng_total_cfu_g": 1000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-002",
+    "pengolahan_id": "PRC-2024-002",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_bp": 1067,
+    "kadar_abu_bp": 331,
+    "angka_lempeng_total_cfu_g": 100000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-003",
+    "pengolahan_id": "PRC-2024-003",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_bp": 1150,
+    "kadar_abu_bp": 273,
+    "angka_lempeng_total_cfu_g": 5000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-004",
+    "pengolahan_id": "PRC-2024-004",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 1170,
+    "kadar_abu_bp": 735,
+    "angka_lempeng_total_cfu_g": 100000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-005",
+    "pengolahan_id": "PRC-2024-005",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 1098,
+    "kadar_abu_bp": 529,
+    "angka_lempeng_total_cfu_g": 5000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-006",
+    "pengolahan_id": "PRC-2024-006",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 870,
+    "kadar_abu_bp": 651,
+    "angka_lempeng_total_cfu_g": 10000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-007",
+    "pengolahan_id": "PRC-2024-007",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 976,
+    "kadar_abu_bp": 365,
+    "angka_lempeng_total_cfu_g": 1000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-008",
+    "pengolahan_id": "PRC-2024-008",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_bp": 763,
+    "kadar_abu_bp": 392,
+    "angka_lempeng_total_cfu_g": 100000,
+    "lulus": false,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-009",
+    "pengolahan_id": "PRC-2024-009",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_bp": 739,
+    "kadar_abu_bp": 616,
+    "angka_lempeng_total_cfu_g": 5000,
+    "lulus": false,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-010",
+    "pengolahan_id": "PRC-2024-010",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 799,
+    "kadar_abu_bp": 480,
+    "angka_lempeng_total_cfu_g": 1000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-011",
+    "pengolahan_id": "PRC-2024-011",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 834,
+    "kadar_abu_bp": 662,
+    "angka_lempeng_total_cfu_g": 1000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-012",
+    "pengolahan_id": "PRC-2024-012",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 886,
+    "kadar_abu_bp": 766,
+    "angka_lempeng_total_cfu_g": 10000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-013",
+    "pengolahan_id": "PRC-2024-013",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 923,
+    "kadar_abu_bp": 641,
+    "angka_lempeng_total_cfu_g": 100000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-014",
+    "pengolahan_id": "PRC-2024-014",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 732,
+    "kadar_abu_bp": 462,
+    "angka_lempeng_total_cfu_g": 1000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-015",
+    "pengolahan_id": "PRC-2024-015",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 1035,
+    "kadar_abu_bp": 704,
+    "angka_lempeng_total_cfu_g": 5000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-016",
+    "pengolahan_id": "PRC-2024-016",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_bp": 1144,
+    "kadar_abu_bp": 555,
+    "angka_lempeng_total_cfu_g": 1000,
+    "lulus": false,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-017",
+    "pengolahan_id": "PRC-2024-017",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 681,
+    "kadar_abu_bp": 477,
+    "angka_lempeng_total_cfu_g": 1000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-018",
+    "pengolahan_id": "PRC-2024-018",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 727,
+    "kadar_abu_bp": 396,
+    "angka_lempeng_total_cfu_g": 50000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-019",
+    "pengolahan_id": "PRC-2024-019",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 751,
+    "kadar_abu_bp": 249,
+    "angka_lempeng_total_cfu_g": 1000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-020",
+    "pengolahan_id": "PRC-2024-020",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_bp": 1200,
+    "kadar_abu_bp": 410,
+    "angka_lempeng_total_cfu_g": 1000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-021",
+    "pengolahan_id": "PRC-2024-021",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_bp": 1053,
+    "kadar_abu_bp": 770,
+    "angka_lempeng_total_cfu_g": 5000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-022",
+    "pengolahan_id": "PRC-2024-022",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_bp": 743,
+    "kadar_abu_bp": 484,
+    "angka_lempeng_total_cfu_g": 1000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-023",
+    "pengolahan_id": "PRC-2024-023",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_bp": 879,
+    "kadar_abu_bp": 354,
+    "angka_lempeng_total_cfu_g": 10000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-024",
+    "pengolahan_id": "PRC-2024-024",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_bp": 1067,
+    "kadar_abu_bp": 298,
+    "angka_lempeng_total_cfu_g": 10000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-025",
+    "pengolahan_id": "PRC-2024-025",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_bp": 1157,
+    "kadar_abu_bp": 545,
+    "angka_lempeng_total_cfu_g": 50000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-026",
+    "pengolahan_id": "PRC-2024-026",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_bp": 646,
+    "kadar_abu_bp": 614,
+    "angka_lempeng_total_cfu_g": 5000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-027",
+    "pengolahan_id": "PRC-2024-027",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 1110,
+    "kadar_abu_bp": 560,
+    "angka_lempeng_total_cfu_g": 1000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-028",
+    "pengolahan_id": "PRC-2024-028",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_bp": 808,
+    "kadar_abu_bp": 457,
+    "angka_lempeng_total_cfu_g": 10000,
+    "lulus": false,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-029",
+    "pengolahan_id": "PRC-2024-029",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 608,
+    "kadar_abu_bp": 452,
+    "angka_lempeng_total_cfu_g": 50000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  },
+  {
+    "pengujian_id": "TST-2024-030",
+    "pengolahan_id": "PRC-2024-030",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_bp": 981,
+    "kadar_abu_bp": 697,
+    "angka_lempeng_total_cfu_g": 5000,
+    "lulus": true,
+    "hdcs_version": "1.0"
+  }
+]

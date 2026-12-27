@@ -1,0 +1,212 @@
+[
+  {
+    "pengemasan_id": "PKG-2024-001",
+    "pengolahan_id": "PRC-2024-001",
+    "jenis_kemasan": "Vacuum pack",
+    "jumlah_kemasan": 98,
+    "berat_per_kemasan_kg": 25.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-002",
+    "pengolahan_id": "PRC-2024-002",
+    "jenis_kemasan": "Vacuum pack",
+    "jumlah_kemasan": 150,
+    "berat_per_kemasan_kg": 10.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-003",
+    "pengolahan_id": "PRC-2024-003",
+    "jenis_kemasan": "Kardus + plastik food grade",
+    "jumlah_kemasan": 189,
+    "berat_per_kemasan_kg": 25.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-004",
+    "pengolahan_id": "PRC-2024-004",
+    "jenis_kemasan": "Kardus + plastik food grade",
+    "jumlah_kemasan": 88,
+    "berat_per_kemasan_kg": 10.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-005",
+    "pengolahan_id": "PRC-2024-005",
+    "jenis_kemasan": "Karung PP",
+    "jumlah_kemasan": 40,
+    "berat_per_kemasan_kg": 5.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-006",
+    "pengolahan_id": "PRC-2024-006",
+    "jenis_kemasan": "Kardus + plastik food grade",
+    "jumlah_kemasan": 40,
+    "berat_per_kemasan_kg": 5.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-007",
+    "pengolahan_id": "PRC-2024-007",
+    "jenis_kemasan": "Karung PP",
+    "jumlah_kemasan": 65,
+    "berat_per_kemasan_kg": 25.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-008",
+    "pengolahan_id": "PRC-2024-008",
+    "jenis_kemasan": "Kardus + plastik food grade",
+    "jumlah_kemasan": 195,
+    "berat_per_kemasan_kg": 10.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-009",
+    "pengolahan_id": "PRC-2024-009",
+    "jenis_kemasan": "Karung PP",
+    "jumlah_kemasan": 59,
+    "berat_per_kemasan_kg": 10.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-010",
+    "pengolahan_id": "PRC-2024-010",
+    "jenis_kemasan": "Karung PP",
+    "jumlah_kemasan": 102,
+    "berat_per_kemasan_kg": 5.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-011",
+    "pengolahan_id": "PRC-2024-011",
+    "jenis_kemasan": "Kardus + plastik food grade",
+    "jumlah_kemasan": 13,
+    "berat_per_kemasan_kg": 5.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-012",
+    "pengolahan_id": "PRC-2024-012",
+    "jenis_kemasan": "Kardus + plastik food grade",
+    "jumlah_kemasan": 21,
+    "berat_per_kemasan_kg": 1.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-013",
+    "pengolahan_id": "PRC-2024-013",
+    "jenis_kemasan": "Vacuum pack",
+    "jumlah_kemasan": 84,
+    "berat_per_kemasan_kg": 5.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-014",
+    "pengolahan_id": "PRC-2024-014",
+    "jenis_kemasan": "Vacuum pack",
+    "jumlah_kemasan": 135,
+    "berat_per_kemasan_kg": 1.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-015",
+    "pengolahan_id": "PRC-2024-015",
+    "jenis_kemasan": "Karung PP",
+    "jumlah_kemasan": 156,
+    "berat_per_kemasan_kg": 10.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-016",
+    "pengolahan_id": "PRC-2024-016",
+    "jenis_kemasan": "Kardus + plastik food grade",
+    "jumlah_kemasan": 132,
+    "berat_per_kemasan_kg": 25.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-017",
+    "pengolahan_id": "PRC-2024-017",
+    "jenis_kemasan": "Kardus + plastik food grade",
+    "jumlah_kemasan": 57,
+    "berat_per_kemasan_kg": 1.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-018",
+    "pengolahan_id": "PRC-2024-018",
+    "jenis_kemasan": "Kardus + plastik food grade",
+    "jumlah_kemasan": 132,
+    "berat_per_kemasan_kg": 1.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-019",
+    "pengolahan_id": "PRC-2024-019",
+    "jenis_kemasan": "Karung PP",
+    "jumlah_kemasan": 112,
+    "berat_per_kemasan_kg": 25.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-020",
+    "pengolahan_id": "PRC-2024-020",
+    "jenis_kemasan": "Karung PP",
+    "jumlah_kemasan": 157,
+    "berat_per_kemasan_kg": 1.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-021",
+    "pengolahan_id": "PRC-2024-021",
+    "jenis_kemasan": "Karung PP",
+    "jumlah_kemasan": 48,
+    "berat_per_kemasan_kg": 10.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-022",
+    "pengolahan_id": "PRC-2024-022",
+    "jenis_kemasan": "Karung PP",
+    "jumlah_kemasan": 73,
+    "berat_per_kemasan_kg": 1.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-023",
+    "pengolahan_id": "PRC-2024-023",
+    "jenis_kemasan": "Vacuum pack",
+    "jumlah_kemasan": 116,
+    "berat_per_kemasan_kg": 5.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-024",
+    "pengolahan_id": "PRC-2024-024",
+    "jenis_kemasan": "Vacuum pack",
+    "jumlah_kemasan": 107,
+    "berat_per_kemasan_kg": 25.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-025",
+    "pengolahan_id": "PRC-2024-025",
+    "jenis_kemasan": "Kardus + plastik food grade",
+    "jumlah_kemasan": 86,
+    "berat_per_kemasan_kg": 25.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-026",
+    "pengolahan_id": "PRC-2024-026",
+    "jenis_kemasan": "Kardus + plastik food grade",
+    "jumlah_kemasan": 155,
+    "berat_per_kemasan_kg": 1.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-027",
+    "pengolahan_id": "PRC-2024-027",
+    "jenis_kemasan": "Vacuum pack",
+    "jumlah_kemasan": 199,
+    "berat_per_kemasan_kg": 1.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-028",
+    "pengolahan_id": "PRC-2024-028",
+    "jenis_kemasan": "Karung PP",
+    "jumlah_kemasan": 170,
+    "berat_per_kemasan_kg": 5.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-029",
+    "pengolahan_id": "PRC-2024-029",
+    "jenis_kemasan": "Kardus + plastik food grade",
+    "jumlah_kemasan": 179,
+    "berat_per_kemasan_kg": 1.0
+  },
+  {
+    "pengemasan_id": "PKG-2024-030",
+    "pengolahan_id": "PRC-2024-030",
+    "jenis_kemasan": "Karung PP",
+    "jumlah_kemasan": 71,
+    "berat_per_kemasan_kg": 5.0
+  }
+]

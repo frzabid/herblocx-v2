@@ -1,0 +1,212 @@
+[
+  {
+    "petani_id": "FRM-2024-001",
+    "nama": "Siti Aminah",
+    "wilayah": "Karanganyar, Jawa Tengah",
+    "luas_lahan_ha": 2.3,
+    "terdaftar": "2024-01-16"
+  },
+  {
+    "petani_id": "FRM-2024-002",
+    "nama": "Dewi Lestari",
+    "wilayah": "Wonogiri, Jawa Tengah",
+    "luas_lahan_ha": 2.29,
+    "terdaftar": "2024-02-13"
+  },
+  {
+    "petani_id": "FRM-2024-003",
+    "nama": "Bambang Irawan",
+    "wilayah": "Karanganyar, Jawa Tengah",
+    "luas_lahan_ha": 1.89,
+    "terdaftar": "2024-01-03"
+  },
+  {
+    "petani_id": "FRM-2024-004",
+    "nama": "Budi Santoso",
+    "wilayah": "Karanganyar, Jawa Tengah",
+    "luas_lahan_ha": 0.89,
+    "terdaftar": "2024-02-02"
+  },
+  {
+    "petani_id": "FRM-2024-005",
+    "nama": "Sri Wahyuni",
+    "wilayah": "Karanganyar, Jawa Tengah",
+    "luas_lahan_ha": 1.82,
+    "terdaftar": "2024-02-15"
+  },
+  {
+    "petani_id": "FRM-2024-006",
+    "nama": "Bambang Irawan",
+    "wilayah": "Malang, Jawa Timur",
+    "luas_lahan_ha": 0.9,
+    "terdaftar": "2024-02-07"
+  },
+  {
+    "petani_id": "FRM-2024-007",
+    "nama": "Hasan Basri",
+    "wilayah": "Karanganyar, Jawa Tengah",
+    "luas_lahan_ha": 2.35,
+    "terdaftar": "2024-01-11"
+  },
+  {
+    "petani_id": "FRM-2024-008",
+    "nama": "Joko Susilo",
+    "wilayah": "Pacitan, Jawa Timur",
+    "luas_lahan_ha": 1.05,
+    "terdaftar": "2024-01-14"
+  },
+  {
+    "petani_id": "FRM-2024-009",
+    "nama": "Rina Wulandari",
+    "wilayah": "Karanganyar, Jawa Tengah",
+    "luas_lahan_ha": 0.55,
+    "terdaftar": "2024-01-07"
+  },
+  {
+    "petani_id": "FRM-2024-010",
+    "nama": "Rina Wulandari",
+    "wilayah": "Pacitan, Jawa Timur",
+    "luas_lahan_ha": 1.93,
+    "terdaftar": "2024-02-21"
+  },
+  {
+    "petani_id": "FRM-2024-011",
+    "nama": "Budi Santoso",
+    "wilayah": "Bantul, DI Yogyakarta",
+    "luas_lahan_ha": 1.54,
+    "terdaftar": "2024-01-08"
+  },
+  {
+    "petani_id": "FRM-2024-012",
+    "nama": "Joko Susilo",
+    "wilayah": "Karanganyar, Jawa Tengah",
+    "luas_lahan_ha": 1.79,
+    "terdaftar": "2024-02-23"
+  },
+  {
+    "petani_id": "FRM-2024-013",
+    "nama": "Sri Wahyuni",
+    "wilayah": "Pacitan, Jawa Timur",
+    "luas_lahan_ha": 1.86,
+    "terdaftar": "2024-02-15"
+  },
+  {
+    "petani_id": "FRM-2024-014",
+    "nama": "Siti Aminah",
+    "wilayah": "Karanganyar, Jawa Tengah",
+    "luas_lahan_ha": 2.09,
+    "terdaftar": "2024-02-19"
+  },
+  {
+    "petani_id": "FRM-2024-015",
+    "nama": "Hasan Basri",
+    "wilayah": "Karanganyar, Jawa Tengah",
+    "luas_lahan_ha": 2.61,
+    "terdaftar": "2024-02-25"
+  },
+  {
+    "petani_id": "FRM-2024-016",
+    "nama": "Siti Aminah",
+    "wilayah": "Malang, Jawa Timur",
+    "luas_lahan_ha": 1.05,
+    "terdaftar": "2024-02-10"
+  },
+  {
+    "petani_id": "FRM-2024-017",
+    "nama": "Rina Wulandari",
+    "wilayah": "Wonogiri, Jawa Tengah",
+    "luas_lahan_ha": 1.3,
+    "terdaftar": "2024-01-14"
+  },
+  {
+    "petani_id": "FRM-2024-018",
+    "nama": "Hasan Basri",
+    "wilayah": "Bantul, DI Yogyakarta",
+    "luas_lahan_ha": 2.83,
+    "terdaftar": "2024-02-11"
+  },
+  {
+    "petani_id": "FRM-2024-019",
+    "nama": "Siti Aminah",
+    "wilayah": "Sumedang, Jawa Barat",
+    "luas_lahan_ha": 2.01,
+    "terdaftar": "2024-02-04"
+  },
+  {
+    "petani_id": "FRM-2024-020",
+    "nama": "Dewi Lestari",
+    "wilayah": "Wonogiri, Jawa Tengah",
+    "luas_lahan_ha": 1.55,
+    "terdaftar": "2024-01-18"
+  },
+  {
+    "petani_id": "FRM-2024-021",
+    "nama": "Bambang Irawan",
+    "wilayah": "Wonogiri, Jawa Tengah",
+    "luas_lahan_ha": 2.15,
+    "terdaftar": "2024-02-23"
+  },
+  {
+    "petani_id": "FRM-2024-022",
+    "nama": "Budi Santoso",
+    "wilayah": "Wonogiri, Jawa Tengah",
+    "luas_lahan_ha": 2.52,
+    "terdaftar": "2024-02-21"
+  },
+  {
+    "petani_id": "FRM-2024-023",
+    "nama": "Rina Wulandari",
+    "wilayah": "Malang, Jawa Timur",
+    "luas_lahan_ha": 1.02,
+    "terdaftar": "2024-01-14"
+  },
+  {
+    "petani_id": "FRM-2024-024",
+    "nama": "Sri Wahyuni",
+    "wilayah": "Bantul, DI Yogyakarta",
+    "luas_lahan_ha": 1.15,
+    "terdaftar": "2024-02-11"
+  },
+  {
+    "petani_id": "FRM-2024-025",
+    "nama": "Nur Hidayah",
+    "wilayah": "Malang, Jawa Timur",
+    "luas_lahan_ha": 2.69,
+    "terdaftar": "2024-02-11"
+  },
+  {
+    "petani_id": "FRM-2024-026",
+    "nama": "Nur Hidayah",
+    "wilayah": "Wonogiri, Jawa Tengah",
+    "luas_lahan_ha": 1.02,
+    "terdaftar": "2024-01-16"
+  },
+  {
+    "petani_id": "FRM-2024-027",
+    "nama": "Bambang Irawan",
+    "wilayah": "Sumedang, Jawa Barat",
+    "luas_lahan_ha": 1.01,
+    "terdaftar": "2024-02-07"
+  },
+  {
+    "petani_id": "FRM-2024-028",
+    "nama": "Joko Susilo",
+    "wilayah": "Sumedang, Jawa Barat",
+    "luas_lahan_ha": 1.38,
+    "terdaftar": "2024-01-15"
+  },
+  {
+    "petani_id": "FRM-2024-029",
+    "nama": "Agus Pranoto",
+    "wilayah": "Sumedang, Jawa Barat",
+    "luas_lahan_ha": 1.63,
+    "terdaftar": "2024-02-18"
+  },
+  {
+    "petani_id": "FRM-2024-030",
+    "nama": "Budi Santoso",
+    "wilayah": "Karanganyar, Jawa Tengah",
+    "luas_lahan_ha": 0.71,
+    "terdaftar": "2024-01-11"
+  }
+]

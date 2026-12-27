@@ -1,0 +1,53 @@
+{
+  "network": "amoy",
+  "reps": 3,
+  "run_id": "1798405066",
+  "regression_gas": {
+    "intercept_a": 48983.94695259625,
+    "slope_b_per_record": 83378.06884875851,
+    "r2": 0.9999915677404477
+  },
+  "by_size": {
+    "1": {
+      "gas_mean": 136036,
+      "gas_per_record": 136036.0,
+      "latency_mean_s": 1.8283333333333334,
+      "latency_sd_s": 0.3617379346064403,
+      "fee_mean_native": 0.0080771375
+    },
+    "5": {
+      "gas_mean": 463839,
+      "gas_per_record": 92767.8,
+      "latency_mean_s": 2.082,
+      "latency_sd_s": 0.38388018964254983,
+      "fee_mean_native": 0.027540440625
+    },
+    "10": {
+      "gas_mean": 881036,
+      "gas_per_record": 88103.6,
+      "latency_mean_s": 2.094333333333333,
+      "latency_sd_s": 0.37528966590266416,
+      "fee_mean_native": 0.0523115125
+    },
+    "25": {
+      "gas_mean": 2132664,
+      "gas_per_record": 85306.56,
+      "latency_mean_s": 1.9516666666666667,
+      "latency_sd_s": 0.303554498127327,
+      "fee_mean_native": 0.126626925
+    },
+    "50": {
+      "gas_mean": 4218749,
+      "gas_per_record": 84374.98,
+      "latency_mean_s": 2.9716666666666667,
+      "latency_sd_s": 0.04178915329763604,
+      "fee_mean_native": 0.250488221875
+    }
+  },
+  "single_new": {
+    "gas_mean": 128176
+  },
+  "single_update_v2": {
+    "gas_mean": 135980
+  }
+}

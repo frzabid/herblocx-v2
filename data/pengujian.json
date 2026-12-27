@@ -1,0 +1,272 @@
+[
+  {
+    "pengujian_id": "TST-2024-001",
+    "pengolahan_id": "PRC-2024-001",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 8.97,
+    "kadar_abu_pct": 3.46,
+    "angka_lempeng_total": 1000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-002",
+    "pengolahan_id": "PRC-2024-002",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_pct": 10.67,
+    "kadar_abu_pct": 3.31,
+    "angka_lempeng_total": 100000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-003",
+    "pengolahan_id": "PRC-2024-003",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_pct": 11.5,
+    "kadar_abu_pct": 2.73,
+    "angka_lempeng_total": 5000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-004",
+    "pengolahan_id": "PRC-2024-004",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 11.7,
+    "kadar_abu_pct": 7.35,
+    "angka_lempeng_total": 100000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-005",
+    "pengolahan_id": "PRC-2024-005",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 10.98,
+    "kadar_abu_pct": 5.29,
+    "angka_lempeng_total": 5000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-006",
+    "pengolahan_id": "PRC-2024-006",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 8.7,
+    "kadar_abu_pct": 6.51,
+    "angka_lempeng_total": 10000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-007",
+    "pengolahan_id": "PRC-2024-007",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 9.76,
+    "kadar_abu_pct": 3.65,
+    "angka_lempeng_total": 1000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-008",
+    "pengolahan_id": "PRC-2024-008",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_pct": 7.63,
+    "kadar_abu_pct": 3.92,
+    "angka_lempeng_total": 100000.0,
+    "lulus": false
+  },
+  {
+    "pengujian_id": "TST-2024-009",
+    "pengolahan_id": "PRC-2024-009",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_pct": 7.39,
+    "kadar_abu_pct": 6.16,
+    "angka_lempeng_total": 5000.0,
+    "lulus": false
+  },
+  {
+    "pengujian_id": "TST-2024-010",
+    "pengolahan_id": "PRC-2024-010",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 7.99,
+    "kadar_abu_pct": 4.8,
+    "angka_lempeng_total": 1000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-011",
+    "pengolahan_id": "PRC-2024-011",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 8.34,
+    "kadar_abu_pct": 6.62,
+    "angka_lempeng_total": 1000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-012",
+    "pengolahan_id": "PRC-2024-012",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 8.86,
+    "kadar_abu_pct": 7.66,
+    "angka_lempeng_total": 10000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-013",
+    "pengolahan_id": "PRC-2024-013",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 9.23,
+    "kadar_abu_pct": 6.41,
+    "angka_lempeng_total": 100000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-014",
+    "pengolahan_id": "PRC-2024-014",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 7.32,
+    "kadar_abu_pct": 4.62,
+    "angka_lempeng_total": 1000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-015",
+    "pengolahan_id": "PRC-2024-015",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 10.35,
+    "kadar_abu_pct": 7.04,
+    "angka_lempeng_total": 5000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-016",
+    "pengolahan_id": "PRC-2024-016",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_pct": 11.44,
+    "kadar_abu_pct": 5.55,
+    "angka_lempeng_total": 1000.0,
+    "lulus": false
+  },
+  {
+    "pengujian_id": "TST-2024-017",
+    "pengolahan_id": "PRC-2024-017",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 6.81,
+    "kadar_abu_pct": 4.77,
+    "angka_lempeng_total": 1000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-018",
+    "pengolahan_id": "PRC-2024-018",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 7.27,
+    "kadar_abu_pct": 3.96,
+    "angka_lempeng_total": 50000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-019",
+    "pengolahan_id": "PRC-2024-019",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 7.51,
+    "kadar_abu_pct": 2.49,
+    "angka_lempeng_total": 1000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-020",
+    "pengolahan_id": "PRC-2024-020",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_pct": 12.0,
+    "kadar_abu_pct": 4.1,
+    "angka_lempeng_total": 1000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-021",
+    "pengolahan_id": "PRC-2024-021",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_pct": 10.53,
+    "kadar_abu_pct": 7.7,
+    "angka_lempeng_total": 5000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-022",
+    "pengolahan_id": "PRC-2024-022",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_pct": 7.43,
+    "kadar_abu_pct": 4.84,
+    "angka_lempeng_total": 1000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-023",
+    "pengolahan_id": "PRC-2024-023",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_pct": 8.79,
+    "kadar_abu_pct": 3.54,
+    "angka_lempeng_total": 10000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-024",
+    "pengolahan_id": "PRC-2024-024",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_pct": 10.67,
+    "kadar_abu_pct": 2.98,
+    "angka_lempeng_total": 10000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-025",
+    "pengolahan_id": "PRC-2024-025",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_pct": 11.57,
+    "kadar_abu_pct": 5.45,
+    "angka_lempeng_total": 50000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-026",
+    "pengolahan_id": "PRC-2024-026",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_pct": 6.46,
+    "kadar_abu_pct": 6.14,
+    "angka_lempeng_total": 5000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-027",
+    "pengolahan_id": "PRC-2024-027",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 11.1,
+    "kadar_abu_pct": 5.6,
+    "angka_lempeng_total": 1000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-028",
+    "pengolahan_id": "PRC-2024-028",
+    "laboratorium": "Lab Uji Mutu Surabaya",
+    "kadar_air_pct": 8.08,
+    "kadar_abu_pct": 4.57,
+    "angka_lempeng_total": 10000.0,
+    "lulus": false
+  },
+  {
+    "pengujian_id": "TST-2024-029",
+    "pengolahan_id": "PRC-2024-029",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 6.08,
+    "kadar_abu_pct": 4.52,
+    "angka_lempeng_total": 50000.0,
+    "lulus": true
+  },
+  {
+    "pengujian_id": "TST-2024-030",
+    "pengolahan_id": "PRC-2024-030",
+    "laboratorium": "Lab Terakreditasi KAN Bogor",
+    "kadar_air_pct": 9.81,
+    "kadar_abu_pct": 6.97,
+    "angka_lempeng_total": 5000.0,
+    "lulus": true
+  }
+]

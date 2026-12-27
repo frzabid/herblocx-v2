@@ -1,0 +1,242 @@
+[
+  {
+    "transaksi_id": "TRX-2024-001",
+    "batch_id": "BTH-2024-001",
+    "buyer_id": "BYR-023",
+    "harga_per_kg_idr": 88000.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-10-09"
+  },
+  {
+    "transaksi_id": "TRX-2024-002",
+    "batch_id": "BTH-2024-002",
+    "buyer_id": "BYR-013",
+    "harga_per_kg_idr": 129000.0,
+    "mata_uang_kontrak": "IDR",
+    "tanggal": "2024-09-26"
+  },
+  {
+    "transaksi_id": "TRX-2024-003",
+    "batch_id": "BTH-2024-003",
+    "buyer_id": "BYR-003",
+    "harga_per_kg_idr": 65000.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-09-17"
+  },
+  {
+    "transaksi_id": "TRX-2024-004",
+    "batch_id": "BTH-2024-004",
+    "buyer_id": "BYR-004",
+    "harga_per_kg_idr": 149000.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-10-22"
+  },
+  {
+    "transaksi_id": "TRX-2024-005",
+    "batch_id": "BTH-2024-005",
+    "buyer_id": "BYR-017",
+    "harga_per_kg_idr": 130500.0,
+    "mata_uang_kontrak": "IDR",
+    "tanggal": "2024-10-09"
+  },
+  {
+    "transaksi_id": "TRX-2024-006",
+    "batch_id": "BTH-2024-006",
+    "buyer_id": "BYR-028",
+    "harga_per_kg_idr": 94000.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-09-23"
+  },
+  {
+    "transaksi_id": "TRX-2024-007",
+    "batch_id": "BTH-2024-007",
+    "buyer_id": "BYR-002",
+    "harga_per_kg_idr": 49000.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-10-06"
+  },
+  {
+    "transaksi_id": "TRX-2024-008",
+    "batch_id": "BTH-2024-008",
+    "buyer_id": "BYR-025",
+    "harga_per_kg_idr": 88500.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-10-15"
+  },
+  {
+    "transaksi_id": "TRX-2024-009",
+    "batch_id": "BTH-2024-009",
+    "buyer_id": "BYR-002",
+    "harga_per_kg_idr": 51000.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-10-02"
+  },
+  {
+    "transaksi_id": "TRX-2024-010",
+    "batch_id": "BTH-2024-010",
+    "buyer_id": "BYR-005",
+    "harga_per_kg_idr": 143500.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-09-25"
+  },
+  {
+    "transaksi_id": "TRX-2024-011",
+    "batch_id": "BTH-2024-011",
+    "buyer_id": "BYR-029",
+    "harga_per_kg_idr": 114000.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-09-04"
+  },
+  {
+    "transaksi_id": "TRX-2024-012",
+    "batch_id": "BTH-2024-012",
+    "buyer_id": "BYR-001",
+    "harga_per_kg_idr": 149500.0,
+    "mata_uang_kontrak": "IDR",
+    "tanggal": "2024-10-12"
+  },
+  {
+    "transaksi_id": "TRX-2024-013",
+    "batch_id": "BTH-2024-013",
+    "buyer_id": "BYR-006",
+    "harga_per_kg_idr": 64500.0,
+    "mata_uang_kontrak": "IDR",
+    "tanggal": "2024-10-02"
+  },
+  {
+    "transaksi_id": "TRX-2024-014",
+    "batch_id": "BTH-2024-014",
+    "buyer_id": "BYR-014",
+    "harga_per_kg_idr": 36500.0,
+    "mata_uang_kontrak": "IDR",
+    "tanggal": "2024-10-20"
+  },
+  {
+    "transaksi_id": "TRX-2024-015",
+    "batch_id": "BTH-2024-015",
+    "buyer_id": "BYR-030",
+    "harga_per_kg_idr": 39500.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-10-27"
+  },
+  {
+    "transaksi_id": "TRX-2024-016",
+    "batch_id": "BTH-2024-016",
+    "buyer_id": "BYR-004",
+    "harga_per_kg_idr": 107500.0,
+    "mata_uang_kontrak": "IDR",
+    "tanggal": "2024-09-28"
+  },
+  {
+    "transaksi_id": "TRX-2024-017",
+    "batch_id": "BTH-2024-017",
+    "buyer_id": "BYR-030",
+    "harga_per_kg_idr": 116500.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-09-29"
+  },
+  {
+    "transaksi_id": "TRX-2024-018",
+    "batch_id": "BTH-2024-018",
+    "buyer_id": "BYR-023",
+    "harga_per_kg_idr": 59500.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-10-20"
+  },
+  {
+    "transaksi_id": "TRX-2024-019",
+    "batch_id": "BTH-2024-019",
+    "buyer_id": "BYR-016",
+    "harga_per_kg_idr": 85000.0,
+    "mata_uang_kontrak": "IDR",
+    "tanggal": "2024-09-26"
+  },
+  {
+    "transaksi_id": "TRX-2024-020",
+    "batch_id": "BTH-2024-020",
+    "buyer_id": "BYR-018",
+    "harga_per_kg_idr": 43500.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-09-09"
+  },
+  {
+    "transaksi_id": "TRX-2024-021",
+    "batch_id": "BTH-2024-021",
+    "buyer_id": "BYR-030",
+    "harga_per_kg_idr": 101500.0,
+    "mata_uang_kontrak": "IDR",
+    "tanggal": "2024-10-22"
+  },
+  {
+    "transaksi_id": "TRX-2024-022",
+    "batch_id": "BTH-2024-022",
+    "buyer_id": "BYR-003",
+    "harga_per_kg_idr": 60000.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-09-18"
+  },
+  {
+    "transaksi_id": "TRX-2024-023",
+    "batch_id": "BTH-2024-023",
+    "buyer_id": "BYR-030",
+    "harga_per_kg_idr": 125500.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-10-19"
+  },
+  {
+    "transaksi_id": "TRX-2024-024",
+    "batch_id": "BTH-2024-024",
+    "buyer_id": "BYR-001",
+    "harga_per_kg_idr": 61000.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-10-20"
+  },
+  {
+    "transaksi_id": "TRX-2024-025",
+    "batch_id": "BTH-2024-025",
+    "buyer_id": "BYR-019",
+    "harga_per_kg_idr": 99000.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-10-22"
+  },
+  {
+    "transaksi_id": "TRX-2024-026",
+    "batch_id": "BTH-2024-026",
+    "buyer_id": "BYR-005",
+    "harga_per_kg_idr": 82000.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-09-19"
+  },
+  {
+    "transaksi_id": "TRX-2024-027",
+    "batch_id": "BTH-2024-027",
+    "buyer_id": "BYR-011",
+    "harga_per_kg_idr": 95500.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-09-26"
+  },
+  {
+    "transaksi_id": "TRX-2024-028",
+    "batch_id": "BTH-2024-028",
+    "buyer_id": "BYR-030",
+    "harga_per_kg_idr": 66000.0,
+    "mata_uang_kontrak": "IDR",
+    "tanggal": "2024-10-11"
+  },
+  {
+    "transaksi_id": "TRX-2024-029",
+    "batch_id": "BTH-2024-029",
+    "buyer_id": "BYR-008",
+    "harga_per_kg_idr": 98000.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-09-11"
+  },
+  {
+    "transaksi_id": "TRX-2024-030",
+    "batch_id": "BTH-2024-030",
+    "buyer_id": "BYR-028",
+    "harga_per_kg_idr": 124000.0,
+    "mata_uang_kontrak": "USD",
+    "tanggal": "2024-08-30"
+  }
+]

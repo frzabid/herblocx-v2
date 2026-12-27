@@ -1,0 +1,212 @@
+[
+  {
+    "batch_id": "BTH-2024-001",
+    "pengemasan_id": "PKG-2024-001",
+    "komoditas": "Cengkeh",
+    "berat_bersih_kg": 126.5,
+    "kode_hs": "0910.11"
+  },
+  {
+    "batch_id": "BTH-2024-002",
+    "pengemasan_id": "PKG-2024-002",
+    "komoditas": "Jahe merah",
+    "berat_bersih_kg": 468.0,
+    "kode_hs": "0910.30"
+  },
+  {
+    "batch_id": "BTH-2024-003",
+    "pengemasan_id": "PKG-2024-003",
+    "komoditas": "Sambiloto",
+    "berat_bersih_kg": 531.0,
+    "kode_hs": "0910.30"
+  },
+  {
+    "batch_id": "BTH-2024-004",
+    "pengemasan_id": "PKG-2024-004",
+    "komoditas": "Jahe merah",
+    "berat_bersih_kg": 287.0,
+    "kode_hs": "0910.30"
+  },
+  {
+    "batch_id": "BTH-2024-005",
+    "pengemasan_id": "PKG-2024-005",
+    "komoditas": "Lengkuas",
+    "berat_bersih_kg": 769.5,
+    "kode_hs": "0910.30"
+  },
+  {
+    "batch_id": "BTH-2024-006",
+    "pengemasan_id": "PKG-2024-006",
+    "komoditas": "Temulawak",
+    "berat_bersih_kg": 753.5,
+    "kode_hs": "0910.11"
+  },
+  {
+    "batch_id": "BTH-2024-007",
+    "pengemasan_id": "PKG-2024-007",
+    "komoditas": "Lengkuas",
+    "berat_bersih_kg": 856.5,
+    "kode_hs": "1211.90"
+  },
+  {
+    "batch_id": "BTH-2024-008",
+    "pengemasan_id": "PKG-2024-008",
+    "komoditas": "Sambiloto",
+    "berat_bersih_kg": 727.0,
+    "kode_hs": "0910.11"
+  },
+  {
+    "batch_id": "BTH-2024-009",
+    "pengemasan_id": "PKG-2024-009",
+    "komoditas": "Kayu manis",
+    "berat_bersih_kg": 167.5,
+    "kode_hs": "1211.90"
+  },
+  {
+    "batch_id": "BTH-2024-010",
+    "pengemasan_id": "PKG-2024-010",
+    "komoditas": "Kencur",
+    "berat_bersih_kg": 713.0,
+    "kode_hs": "0910.11"
+  },
+  {
+    "batch_id": "BTH-2024-011",
+    "pengemasan_id": "PKG-2024-011",
+    "komoditas": "Lengkuas",
+    "berat_bersih_kg": 896.0,
+    "kode_hs": "0910.11"
+  },
+  {
+    "batch_id": "BTH-2024-012",
+    "pengemasan_id": "PKG-2024-012",
+    "komoditas": "Temulawak",
+    "berat_bersih_kg": 111.0,
+    "kode_hs": "0910.11"
+  },
+  {
+    "batch_id": "BTH-2024-013",
+    "pengemasan_id": "PKG-2024-013",
+    "komoditas": "Lengkuas",
+    "berat_bersih_kg": 659.0,
+    "kode_hs": "1211.90"
+  },
+  {
+    "batch_id": "BTH-2024-014",
+    "pengemasan_id": "PKG-2024-014",
+    "komoditas": "Sambiloto",
+    "berat_bersih_kg": 993.0,
+    "kode_hs": "0910.30"
+  },
+  {
+    "batch_id": "BTH-2024-015",
+    "pengemasan_id": "PKG-2024-015",
+    "komoditas": "Pala",
+    "berat_bersih_kg": 177.0,
+    "kode_hs": "0910.30"
+  },
+  {
+    "batch_id": "BTH-2024-016",
+    "pengemasan_id": "PKG-2024-016",
+    "komoditas": "Lengkuas",
+    "berat_bersih_kg": 766.5,
+    "kode_hs": "0910.30"
+  },
+  {
+    "batch_id": "BTH-2024-017",
+    "pengemasan_id": "PKG-2024-017",
+    "komoditas": "Lengkuas",
+    "berat_bersih_kg": 562.0,
+    "kode_hs": "1211.90"
+  },
+  {
+    "batch_id": "BTH-2024-018",
+    "pengemasan_id": "PKG-2024-018",
+    "komoditas": "Pala",
+    "berat_bersih_kg": 498.0,
+    "kode_hs": "0910.11"
+  },
+  {
+    "batch_id": "BTH-2024-019",
+    "pengemasan_id": "PKG-2024-019",
+    "komoditas": "Sambiloto",
+    "berat_bersih_kg": 90.5,
+    "kode_hs": "0910.30"
+  },
+  {
+    "batch_id": "BTH-2024-020",
+    "pengemasan_id": "PKG-2024-020",
+    "komoditas": "Serai wangi",
+    "berat_bersih_kg": 668.0,
+    "kode_hs": "0910.30"
+  },
+  {
+    "batch_id": "BTH-2024-021",
+    "pengemasan_id": "PKG-2024-021",
+    "komoditas": "Jahe merah",
+    "berat_bersih_kg": 143.5,
+    "kode_hs": "0910.11"
+  },
+  {
+    "batch_id": "BTH-2024-022",
+    "pengemasan_id": "PKG-2024-022",
+    "komoditas": "Sambiloto",
+    "berat_bersih_kg": 651.0,
+    "kode_hs": "0910.11"
+  },
+  {
+    "batch_id": "BTH-2024-023",
+    "pengemasan_id": "PKG-2024-023",
+    "komoditas": "Lengkuas",
+    "berat_bersih_kg": 640.0,
+    "kode_hs": "0910.11"
+  },
+  {
+    "batch_id": "BTH-2024-024",
+    "pengemasan_id": "PKG-2024-024",
+    "komoditas": "Kunyit",
+    "berat_bersih_kg": 531.5,
+    "kode_hs": "1211.90"
+  },
+  {
+    "batch_id": "BTH-2024-025",
+    "pengemasan_id": "PKG-2024-025",
+    "komoditas": "Pala",
+    "berat_bersih_kg": 988.0,
+    "kode_hs": "0910.30"
+  },
+  {
+    "batch_id": "BTH-2024-026",
+    "pengemasan_id": "PKG-2024-026",
+    "komoditas": "Kunyit",
+    "berat_bersih_kg": 649.0,
+    "kode_hs": "0910.30"
+  },
+  {
+    "batch_id": "BTH-2024-027",
+    "pengemasan_id": "PKG-2024-027",
+    "komoditas": "Pala",
+    "berat_bersih_kg": 143.0,
+    "kode_hs": "0910.30"
+  },
+  {
+    "batch_id": "BTH-2024-028",
+    "pengemasan_id": "PKG-2024-028",
+    "komoditas": "Serai wangi",
+    "berat_bersih_kg": 468.0,
+    "kode_hs": "0910.30"
+  },
+  {
+    "batch_id": "BTH-2024-029",
+    "pengemasan_id": "PKG-2024-029",
+    "komoditas": "Serai wangi",
+    "berat_bersih_kg": 736.0,
+    "kode_hs": "0910.11"
+  },
+  {
+    "batch_id": "BTH-2024-030",
+    "pengemasan_id": "PKG-2024-030",
+    "komoditas": "Kunyit",
+    "berat_bersih_kg": 387.5,
+    "kode_hs": "0910.30"
+  }
+]

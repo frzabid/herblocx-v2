@@ -1,0 +1,16 @@
+{
+  "petani": "petani_id",
+  "kebun": "kebun_id",
+  "panen": "panen_id",
+  "pasca_panen": "pasca_panen_id",
+  "pengolahan": "pengolahan_id",
+  "pengujian": "pengujian_id",
+  "sertifikasi": "sertifikasi_id",
+  "pengemasan": "pengemasan_id",
+  "batch_produk": "batch_id",
+  "transaksi": "transaksi_id",
+  "pengiriman": "pengiriman_id",
+  "dokumen_ekspor": "dokumen_id",
+  "buyer": "buyer_id",
+  "supplier": "supplier_id"
+}

@@ -1,0 +1,158 @@
+{
+  "raw": {
+    "n": 420,
+    "naive_mismatch": 154,
+    "patch_mismatch": 0,
+    "jcs_mismatch": 0,
+    "jcs_rejected": 0
+  },
+  "hdcs": {
+    "n": 420,
+    "naive_mismatch": 0,
+    "patch_mismatch": 0,
+    "jcs_mismatch": 0,
+    "jcs_rejected": 0
+  },
+  "edge_cases": {
+    "n": 19,
+    "naive_mismatch": 7,
+    "patch_mismatch": 4,
+    "jcs_mismatch": 0,
+    "jcs_rejected": 1
+  },
+  "edge_detail": {
+    "integral_float": {
+      "naive_mismatch": 1,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 0
+    },
+    "small_float": {
+      "naive_mismatch": 0,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 0
+    },
+    "sum_float": {
+      "naive_mismatch": 0,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 0
+    },
+    "tiny_float": {
+      "naive_mismatch": 1,
+      "patch_mismatch": 1,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 0
+    },
+    "large_float": {
+      "naive_mismatch": 0,
+      "patch_mismatch": 1,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 0
+    },
+    "sci_float": {
+      "naive_mismatch": 1,
+      "patch_mismatch": 1,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 0
+    },
+    "negative_zero": {
+      "naive_mismatch": 1,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 0
+    },
+    "big_int": {
+      "naive_mismatch": 1,
+      "patch_mismatch": 1,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 1,
+      "hdcs_valid": 0
+    },
+    "currency_idr": {
+      "naive_mismatch": 1,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 0
+    },
+    "percent": {
+      "naive_mismatch": 0,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 0
+    },
+    "unicode_name": {
+      "naive_mismatch": 0,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 1
+    },
+    "accented": {
+      "naive_mismatch": 0,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 1
+    },
+    "emoji": {
+      "naive_mismatch": 0,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 1
+    },
+    "escaped_quote": {
+      "naive_mismatch": 0,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 1
+    },
+    "newline": {
+      "naive_mismatch": 0,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 0
+    },
+    "nested_list": {
+      "naive_mismatch": 1,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 0
+    },
+    "empty_string": {
+      "naive_mismatch": 0,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 0
+    },
+    "null_value": {
+      "naive_mismatch": 0,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 0
+    },
+    "bool": {
+      "naive_mismatch": 0,
+      "patch_mismatch": 0,
+      "jcs_mismatch": 0,
+      "jcs_rejected": 0,
+      "hdcs_valid": 1
+    }
+  }
+}

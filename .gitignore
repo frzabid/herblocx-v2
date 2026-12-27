@@ -1,0 +1,13 @@
+# Rahasia: jangan pernah diunggah
+.env
+.env.*
+!.env.example
+herblocx_onchain*.py
+
+# Python / Node / editor
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.claude/
+.vscode/

@@ -1,0 +1,8592 @@
+[
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "petani",
+  "id": "petani:FRM-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "kebun",
+  "id": "kebun:KBN-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-001",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-003",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-005",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-009",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-011",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-013",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-014",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-016",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-017",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-019",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-021",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-022",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-025",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "panen",
+  "id": "panen:HRV-2024-030",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-001",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-002",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-003",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-004",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-005",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-006",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-007",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-008",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-009",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-010",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-011",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-012",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-013",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-014",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-015",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-016",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-017",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-018",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-019",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-020",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-021",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-022",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-023",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-024",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-025",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-026",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-027",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-028",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-029",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-030",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-001",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-002",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-003",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-004",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-005",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-006",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-007",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-008",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-009",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-010",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-011",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-012",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-013",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-014",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-015",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-016",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-017",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-018",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-019",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-020",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-021",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-022",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-023",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-024",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-025",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-026",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-027",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-028",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-029",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-030",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-001",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-002",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-003",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-004",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-005",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-006",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-007",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-008",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-009",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-010",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-011",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-012",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-013",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-014",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-015",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-016",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-017",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-018",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-019",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-020",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-021",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-022",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-023",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-024",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-025",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-026",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-027",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-028",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-029",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-030",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-002",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-003",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-004",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-008",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-010",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-011",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-012",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-013",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-014",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-015",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-017",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-018",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-020",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-022",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-023",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-025",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-026",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-027",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-028",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-029",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-001",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-002",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-003",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-004",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-005",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-006",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-007",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-008",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-009",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-010",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-011",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-012",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-013",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-014",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-015",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-016",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-017",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-018",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-019",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-020",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-021",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-022",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-023",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-024",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-025",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-026",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-027",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-028",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-029",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-030",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "buyer",
+  "id": "buyer:BYR-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "raw",
+  "group": "supplier",
+  "id": "supplier:SPL-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "petani",
+  "id": "petani:FRM-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "kebun",
+  "id": "kebun:KBN-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "panen",
+  "id": "panen:HRV-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pasca_panen",
+  "id": "pasca_panen:PHV-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengolahan",
+  "id": "pengolahan:PRC-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengujian",
+  "id": "pengujian:TST-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "sertifikasi",
+  "id": "sertifikasi:CRT-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengemasan",
+  "id": "pengemasan:PKG-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "batch_produk",
+  "id": "batch_produk:BTH-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "transaksi",
+  "id": "transaksi:TRX-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "pengiriman",
+  "id": "pengiriman:SHP-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "dokumen_ekspor",
+  "id": "dokumen_ekspor:PEB-2024-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "buyer",
+  "id": "buyer:BYR-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-001",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-002",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-003",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-004",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-005",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-006",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-007",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-008",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-009",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-010",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-011",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-012",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-013",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-014",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-015",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-016",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-017",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-018",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-019",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-020",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-021",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-022",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-023",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-024",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-025",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-026",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-027",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-028",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-029",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "hdcs",
+  "group": "supplier",
+  "id": "supplier:SPL-030",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:integral_float",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:small_float",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:sum_float",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:tiny_float",
+  "naive_mismatch": 1,
+  "patch_mismatch": 1,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:large_float",
+  "naive_mismatch": 0,
+  "patch_mismatch": 1,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:sci_float",
+  "naive_mismatch": 1,
+  "patch_mismatch": 1,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:negative_zero",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:big_int",
+  "naive_mismatch": 1,
+  "patch_mismatch": 1,
+  "jcs_rejected": 1,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:currency_idr",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:percent",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:unicode_name",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:accented",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:emoji",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:escaped_quote",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:newline",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:nested_list",
+  "naive_mismatch": 1,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:empty_string",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:null_value",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 0
+ },
+ {
+  "set": "edge_cases",
+  "group": "edge_case",
+  "id": "edge:bool",
+  "naive_mismatch": 0,
+  "patch_mismatch": 0,
+  "jcs_rejected": 0,
+  "jcs_mismatch": 0,
+  "hdcs_valid": 1
+ }
+]

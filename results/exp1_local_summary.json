@@ -1,0 +1,55 @@
+{
+  "records": 420,
+  "variants": 3060,
+  "confusion": {
+    "TP": 2220,
+    "FN": 0,
+    "FP": 0,
+    "TN": 840
+  },
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "flag_rate_by_variant": {
+    "numeric_change": {
+      "flagged": 270,
+      "total": 270,
+      "rate": 1.0
+    },
+    "char_change": {
+      "flagged": 420,
+      "total": 420,
+      "rate": 1.0
+    },
+    "field_delete": {
+      "flagged": 420,
+      "total": 420,
+      "rate": 1.0
+    },
+    "field_add": {
+      "flagged": 420,
+      "total": 420,
+      "rate": 1.0
+    },
+    "type_change": {
+      "flagged": 270,
+      "total": 270,
+      "rate": 1.0
+    },
+    "id_change": {
+      "flagged": 420,
+      "total": 420,
+      "rate": 1.0
+    },
+    "key_reorder": {
+      "flagged": 0,
+      "total": 420,
+      "rate": 0.0
+    },
+    "json_roundtrip": {
+      "flagged": 0,
+      "total": 420,
+      "rate": 0.0
+    }
+  }
+}

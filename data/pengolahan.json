@@ -1,0 +1,212 @@
+[
+  {
+    "pengolahan_id": "PRC-2024-001",
+    "pasca_panen_id": "PHV-2024-001",
+    "bentuk": "Serbuk",
+    "rendemen_pct": 8.65,
+    "tanggal": "2024-08-07"
+  },
+  {
+    "pengolahan_id": "PRC-2024-002",
+    "pasca_panen_id": "PHV-2024-002",
+    "bentuk": "Serbuk",
+    "rendemen_pct": 13.88,
+    "tanggal": "2024-08-13"
+  },
+  {
+    "pengolahan_id": "PRC-2024-003",
+    "pasca_panen_id": "PHV-2024-003",
+    "bentuk": "Serbuk",
+    "rendemen_pct": 15.42,
+    "tanggal": "2024-08-04"
+  },
+  {
+    "pengolahan_id": "PRC-2024-004",
+    "pasca_panen_id": "PHV-2024-004",
+    "bentuk": "Simplisia rajangan",
+    "rendemen_pct": 14.55,
+    "tanggal": "2024-08-06"
+  },
+  {
+    "pengolahan_id": "PRC-2024-005",
+    "pasca_panen_id": "PHV-2024-005",
+    "bentuk": "Simplisia rajangan",
+    "rendemen_pct": 12.33,
+    "tanggal": "2024-08-10"
+  },
+  {
+    "pengolahan_id": "PRC-2024-006",
+    "pasca_panen_id": "PHV-2024-006",
+    "bentuk": "Serbuk",
+    "rendemen_pct": 8.03,
+    "tanggal": "2024-08-17"
+  },
+  {
+    "pengolahan_id": "PRC-2024-007",
+    "pasca_panen_id": "PHV-2024-007",
+    "bentuk": "Ekstrak kering",
+    "rendemen_pct": 19.68,
+    "tanggal": "2024-08-18"
+  },
+  {
+    "pengolahan_id": "PRC-2024-008",
+    "pasca_panen_id": "PHV-2024-008",
+    "bentuk": "Ekstrak kering",
+    "rendemen_pct": 20.53,
+    "tanggal": "2024-07-25"
+  },
+  {
+    "pengolahan_id": "PRC-2024-009",
+    "pasca_panen_id": "PHV-2024-009",
+    "bentuk": "Serbuk",
+    "rendemen_pct": 15.33,
+    "tanggal": "2024-08-18"
+  },
+  {
+    "pengolahan_id": "PRC-2024-010",
+    "pasca_panen_id": "PHV-2024-010",
+    "bentuk": "Ekstrak kering",
+    "rendemen_pct": 23.65,
+    "tanggal": "2024-08-07"
+  },
+  {
+    "pengolahan_id": "PRC-2024-011",
+    "pasca_panen_id": "PHV-2024-011",
+    "bentuk": "Serbuk",
+    "rendemen_pct": 19.28,
+    "tanggal": "2024-07-22"
+  },
+  {
+    "pengolahan_id": "PRC-2024-012",
+    "pasca_panen_id": "PHV-2024-012",
+    "bentuk": "Ekstrak kering",
+    "rendemen_pct": 23.3,
+    "tanggal": "2024-08-04"
+  },
+  {
+    "pengolahan_id": "PRC-2024-013",
+    "pasca_panen_id": "PHV-2024-013",
+    "bentuk": "Serbuk",
+    "rendemen_pct": 19.34,
+    "tanggal": "2024-07-29"
+  },
+  {
+    "pengolahan_id": "PRC-2024-014",
+    "pasca_panen_id": "PHV-2024-014",
+    "bentuk": "Serbuk",
+    "rendemen_pct": 19.85,
+    "tanggal": "2024-08-05"
+  },
+  {
+    "pengolahan_id": "PRC-2024-015",
+    "pasca_panen_id": "PHV-2024-015",
+    "bentuk": "Simplisia rajangan",
+    "rendemen_pct": 11.26,
+    "tanggal": "2024-08-09"
+  },
+  {
+    "pengolahan_id": "PRC-2024-016",
+    "pasca_panen_id": "PHV-2024-016",
+    "bentuk": "Serbuk",
+    "rendemen_pct": 19.51,
+    "tanggal": "2024-08-16"
+  },
+  {
+    "pengolahan_id": "PRC-2024-017",
+    "pasca_panen_id": "PHV-2024-017",
+    "bentuk": "Simplisia rajangan",
+    "rendemen_pct": 18.46,
+    "tanggal": "2024-07-28"
+  },
+  {
+    "pengolahan_id": "PRC-2024-018",
+    "pasca_panen_id": "PHV-2024-018",
+    "bentuk": "Serbuk",
+    "rendemen_pct": 17.31,
+    "tanggal": "2024-07-19"
+  },
+  {
+    "pengolahan_id": "PRC-2024-019",
+    "pasca_panen_id": "PHV-2024-019",
+    "bentuk": "Serbuk",
+    "rendemen_pct": 12.88,
+    "tanggal": "2024-08-01"
+  },
+  {
+    "pengolahan_id": "PRC-2024-020",
+    "pasca_panen_id": "PHV-2024-020",
+    "bentuk": "Ekstrak kering",
+    "rendemen_pct": 18.31,
+    "tanggal": "2024-07-29"
+  },
+  {
+    "pengolahan_id": "PRC-2024-021",
+    "pasca_panen_id": "PHV-2024-021",
+    "bentuk": "Serbuk",
+    "rendemen_pct": 15.51,
+    "tanggal": "2024-08-09"
+  },
+  {
+    "pengolahan_id": "PRC-2024-022",
+    "pasca_panen_id": "PHV-2024-022",
+    "bentuk": "Simplisia rajangan",
+    "rendemen_pct": 16.69,
+    "tanggal": "2024-08-13"
+  },
+  {
+    "pengolahan_id": "PRC-2024-023",
+    "pasca_panen_id": "PHV-2024-023",
+    "bentuk": "Ekstrak kering",
+    "rendemen_pct": 10.88,
+    "tanggal": "2024-07-21"
+  },
+  {
+    "pengolahan_id": "PRC-2024-024",
+    "pasca_panen_id": "PHV-2024-024",
+    "bentuk": "Serbuk",
+    "rendemen_pct": 16.76,
+    "tanggal": "2024-08-08"
+  },
+  {
+    "pengolahan_id": "PRC-2024-025",
+    "pasca_panen_id": "PHV-2024-025",
+    "bentuk": "Ekstrak kering",
+    "rendemen_pct": 13.7,
+    "tanggal": "2024-08-14"
+  },
+  {
+    "pengolahan_id": "PRC-2024-026",
+    "pasca_panen_id": "PHV-2024-026",
+    "bentuk": "Simplisia rajangan",
+    "rendemen_pct": 19.44,
+    "tanggal": "2024-07-26"
+  },
+  {
+    "pengolahan_id": "PRC-2024-027",
+    "pasca_panen_id": "PHV-2024-027",
+    "bentuk": "Simplisia rajangan",
+    "rendemen_pct": 10.51,
+    "tanggal": "2024-07-20"
+  },
+  {
+    "pengolahan_id": "PRC-2024-028",
+    "pasca_panen_id": "PHV-2024-028",
+    "bentuk": "Simplisia rajangan",
+    "rendemen_pct": 24.73,
+    "tanggal": "2024-08-07"
+  },
+  {
+    "pengolahan_id": "PRC-2024-029",
+    "pasca_panen_id": "PHV-2024-029",
+    "bentuk": "Simplisia rajangan",
+    "rendemen_pct": 15.74,
+    "tanggal": "2024-08-16"
+  },
+  {
+    "pengolahan_id": "PRC-2024-030",
+    "pasca_panen_id": "PHV-2024-030",
+    "bentuk": "Ekstrak kering",
+    "rendemen_pct": 17.79,
+    "tanggal": "2024-08-10"
+  }
+]

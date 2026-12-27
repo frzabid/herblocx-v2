@@ -1,0 +1,212 @@
+[
+  {
+    "panen_id": "HRV-2024-001",
+    "kebun_id": "KBN-001",
+    "tanggal": "2024-05-22",
+    "berat_basah_kg": 597.0,
+    "kondisi_cuaca": "Berawan"
+  },
+  {
+    "panen_id": "HRV-2024-002",
+    "kebun_id": "KBN-002",
+    "tanggal": "2024-04-27",
+    "berat_basah_kg": 510.5,
+    "kondisi_cuaca": "Cerah"
+  },
+  {
+    "panen_id": "HRV-2024-003",
+    "kebun_id": "KBN-003",
+    "tanggal": "2024-04-21",
+    "berat_basah_kg": 488.0,
+    "kondisi_cuaca": "Cerah"
+  },
+  {
+    "panen_id": "HRV-2024-004",
+    "kebun_id": "KBN-004",
+    "tanggal": "2024-05-19",
+    "berat_basah_kg": 371.5,
+    "kondisi_cuaca": "Berawan"
+  },
+  {
+    "panen_id": "HRV-2024-005",
+    "kebun_id": "KBN-005",
+    "tanggal": "2024-05-06",
+    "berat_basah_kg": 533.0,
+    "kondisi_cuaca": "Hujan ringan"
+  },
+  {
+    "panen_id": "HRV-2024-006",
+    "kebun_id": "KBN-006",
+    "tanggal": "2024-06-10",
+    "berat_basah_kg": 777.5,
+    "kondisi_cuaca": "Hujan ringan"
+  },
+  {
+    "panen_id": "HRV-2024-007",
+    "kebun_id": "KBN-007",
+    "tanggal": "2024-06-01",
+    "berat_basah_kg": 258.5,
+    "kondisi_cuaca": "Cerah"
+  },
+  {
+    "panen_id": "HRV-2024-008",
+    "kebun_id": "KBN-008",
+    "tanggal": "2024-05-07",
+    "berat_basah_kg": 322.5,
+    "kondisi_cuaca": "Cerah"
+  },
+  {
+    "panen_id": "HRV-2024-009",
+    "kebun_id": "KBN-009",
+    "tanggal": "2024-06-13",
+    "berat_basah_kg": 853.0,
+    "kondisi_cuaca": "Hujan ringan"
+  },
+  {
+    "panen_id": "HRV-2024-010",
+    "kebun_id": "KBN-010",
+    "tanggal": "2024-04-07",
+    "berat_basah_kg": 865.5,
+    "kondisi_cuaca": "Berawan"
+  },
+  {
+    "panen_id": "HRV-2024-011",
+    "kebun_id": "KBN-011",
+    "tanggal": "2024-04-07",
+    "berat_basah_kg": 151.0,
+    "kondisi_cuaca": "Hujan ringan"
+  },
+  {
+    "panen_id": "HRV-2024-012",
+    "kebun_id": "KBN-012",
+    "tanggal": "2024-05-31",
+    "berat_basah_kg": 614.5,
+    "kondisi_cuaca": "Hujan ringan"
+  },
+  {
+    "panen_id": "HRV-2024-013",
+    "kebun_id": "KBN-013",
+    "tanggal": "2024-04-20",
+    "berat_basah_kg": 158.0,
+    "kondisi_cuaca": "Hujan ringan"
+  },
+  {
+    "panen_id": "HRV-2024-014",
+    "kebun_id": "KBN-014",
+    "tanggal": "2024-04-10",
+    "berat_basah_kg": 290.0,
+    "kondisi_cuaca": "Cerah"
+  },
+  {
+    "panen_id": "HRV-2024-015",
+    "kebun_id": "KBN-015",
+    "tanggal": "2024-06-15",
+    "berat_basah_kg": 169.5,
+    "kondisi_cuaca": "Hujan ringan"
+  },
+  {
+    "panen_id": "HRV-2024-016",
+    "kebun_id": "KBN-016",
+    "tanggal": "2024-04-30",
+    "berat_basah_kg": 513.0,
+    "kondisi_cuaca": "Cerah"
+  },
+  {
+    "panen_id": "HRV-2024-017",
+    "kebun_id": "KBN-017",
+    "tanggal": "2024-06-11",
+    "berat_basah_kg": 352.0,
+    "kondisi_cuaca": "Hujan ringan"
+  },
+  {
+    "panen_id": "HRV-2024-018",
+    "kebun_id": "KBN-018",
+    "tanggal": "2024-06-15",
+    "berat_basah_kg": 140.5,
+    "kondisi_cuaca": "Hujan ringan"
+  },
+  {
+    "panen_id": "HRV-2024-019",
+    "kebun_id": "KBN-019",
+    "tanggal": "2024-04-10",
+    "berat_basah_kg": 529.0,
+    "kondisi_cuaca": "Hujan ringan"
+  },
+  {
+    "panen_id": "HRV-2024-020",
+    "kebun_id": "KBN-020",
+    "tanggal": "2024-06-13",
+    "berat_basah_kg": 678.5,
+    "kondisi_cuaca": "Hujan ringan"
+  },
+  {
+    "panen_id": "HRV-2024-021",
+    "kebun_id": "KBN-021",
+    "tanggal": "2024-05-10",
+    "berat_basah_kg": 367.0,
+    "kondisi_cuaca": "Cerah"
+  },
+  {
+    "panen_id": "HRV-2024-022",
+    "kebun_id": "KBN-022",
+    "tanggal": "2024-06-24",
+    "berat_basah_kg": 833.0,
+    "kondisi_cuaca": "Berawan"
+  },
+  {
+    "panen_id": "HRV-2024-023",
+    "kebun_id": "KBN-023",
+    "tanggal": "2024-04-30",
+    "berat_basah_kg": 371.5,
+    "kondisi_cuaca": "Berawan"
+  },
+  {
+    "panen_id": "HRV-2024-024",
+    "kebun_id": "KBN-024",
+    "tanggal": "2024-04-16",
+    "berat_basah_kg": 787.5,
+    "kondisi_cuaca": "Hujan ringan"
+  },
+  {
+    "panen_id": "HRV-2024-025",
+    "kebun_id": "KBN-025",
+    "tanggal": "2024-05-08",
+    "berat_basah_kg": 568.0,
+    "kondisi_cuaca": "Berawan"
+  },
+  {
+    "panen_id": "HRV-2024-026",
+    "kebun_id": "KBN-026",
+    "tanggal": "2024-04-09",
+    "berat_basah_kg": 109.5,
+    "kondisi_cuaca": "Berawan"
+  },
+  {
+    "panen_id": "HRV-2024-027",
+    "kebun_id": "KBN-027",
+    "tanggal": "2024-06-18",
+    "berat_basah_kg": 676.5,
+    "kondisi_cuaca": "Cerah"
+  },
+  {
+    "panen_id": "HRV-2024-028",
+    "kebun_id": "KBN-028",
+    "tanggal": "2024-04-09",
+    "berat_basah_kg": 650.5,
+    "kondisi_cuaca": "Cerah"
+  },
+  {
+    "panen_id": "HRV-2024-029",
+    "kebun_id": "KBN-029",
+    "tanggal": "2024-06-03",
+    "berat_basah_kg": 371.5,
+    "kondisi_cuaca": "Cerah"
+  },
+  {
+    "panen_id": "HRV-2024-030",
+    "kebun_id": "KBN-030",
+    "tanggal": "2024-05-14",
+    "berat_basah_kg": 170.0,
+    "kondisi_cuaca": "Cerah"
+  }
+]

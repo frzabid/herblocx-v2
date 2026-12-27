@@ -1,0 +1,4 @@
+web3[tester]>=7,<9
+rfc8785>=0.1.4
+python-dotenv>=1.0
+numpy>=1.26

@@ -1,0 +1,302 @@
+[
+  {
+    "kebun_id": "KBN-001",
+    "petani_id": "FRM-2024-001",
+    "komoditas": "Kayu manis",
+    "koordinat": [
+      -7.36503,
+      109.42384
+    ],
+    "metode": "Konvensional"
+  },
+  {
+    "kebun_id": "KBN-002",
+    "petani_id": "FRM-2024-002",
+    "komoditas": "Cengkeh",
+    "koordinat": [
+      -7.84802,
+      110.26613
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-003",
+    "petani_id": "FRM-2024-003",
+    "komoditas": "Temulawak",
+    "koordinat": [
+      -7.24561,
+      110.18485
+    ],
+    "metode": "Konvensional"
+  },
+  {
+    "kebun_id": "KBN-004",
+    "petani_id": "FRM-2024-004",
+    "komoditas": "Serai wangi",
+    "koordinat": [
+      -8.04383,
+      109.67383
+    ],
+    "metode": "Konvensional"
+  },
+  {
+    "kebun_id": "KBN-005",
+    "petani_id": "FRM-2024-005",
+    "komoditas": "Jahe merah",
+    "koordinat": [
+      -6.86466,
+      111.87926
+    ],
+    "metode": "Konvensional"
+  },
+  {
+    "kebun_id": "KBN-006",
+    "petani_id": "FRM-2024-006",
+    "komoditas": "Cengkeh",
+    "koordinat": [
+      -7.13325,
+      110.03841
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-007",
+    "petani_id": "FRM-2024-007",
+    "komoditas": "Lengkuas",
+    "koordinat": [
+      -7.02166,
+      110.03831
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-008",
+    "petani_id": "FRM-2024-008",
+    "komoditas": "Kunyit",
+    "koordinat": [
+      -7.67652,
+      108.30775
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-009",
+    "petani_id": "FRM-2024-009",
+    "komoditas": "Sambiloto",
+    "koordinat": [
+      -7.74618,
+      107.59738
+    ],
+    "metode": "Konvensional"
+  },
+  {
+    "kebun_id": "KBN-010",
+    "petani_id": "FRM-2024-010",
+    "komoditas": "Lengkuas",
+    "koordinat": [
+      -7.86477,
+      108.70436
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-011",
+    "petani_id": "FRM-2024-011",
+    "komoditas": "Temulawak",
+    "koordinat": [
+      -7.17533,
+      111.58012
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-012",
+    "petani_id": "FRM-2024-012",
+    "komoditas": "Kunyit",
+    "koordinat": [
+      -7.27635,
+      112.23424
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-013",
+    "petani_id": "FRM-2024-013",
+    "komoditas": "Lengkuas",
+    "koordinat": [
+      -7.46126,
+      110.53297
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-014",
+    "petani_id": "FRM-2024-014",
+    "komoditas": "Cengkeh",
+    "koordinat": [
+      -7.14263,
+      110.94934
+    ],
+    "metode": "Konvensional"
+  },
+  {
+    "kebun_id": "KBN-015",
+    "petani_id": "FRM-2024-015",
+    "komoditas": "Kayu manis",
+    "koordinat": [
+      -6.80679,
+      110.74939
+    ],
+    "metode": "Konvensional"
+  },
+  {
+    "kebun_id": "KBN-016",
+    "petani_id": "FRM-2024-016",
+    "komoditas": "Cengkeh",
+    "koordinat": [
+      -7.56792,
+      108.73953
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-017",
+    "petani_id": "FRM-2024-017",
+    "komoditas": "Serai wangi",
+    "koordinat": [
+      -8.17055,
+      110.26961
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-018",
+    "petani_id": "FRM-2024-018",
+    "komoditas": "Jahe merah",
+    "koordinat": [
+      -8.10061,
+      110.65551
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-019",
+    "petani_id": "FRM-2024-019",
+    "komoditas": "Temulawak",
+    "koordinat": [
+      -6.93241,
+      111.79818
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-020",
+    "petani_id": "FRM-2024-020",
+    "komoditas": "Cengkeh",
+    "koordinat": [
+      -7.86679,
+      110.84489
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-021",
+    "petani_id": "FRM-2024-021",
+    "komoditas": "Cengkeh",
+    "koordinat": [
+      -8.01476,
+      112.17757
+    ],
+    "metode": "Konvensional"
+  },
+  {
+    "kebun_id": "KBN-022",
+    "petani_id": "FRM-2024-022",
+    "komoditas": "Kencur",
+    "koordinat": [
+      -7.10153,
+      111.53748
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-023",
+    "petani_id": "FRM-2024-023",
+    "komoditas": "Temulawak",
+    "koordinat": [
+      -8.0643,
+      109.65526
+    ],
+    "metode": "Konvensional"
+  },
+  {
+    "kebun_id": "KBN-024",
+    "petani_id": "FRM-2024-024",
+    "komoditas": "Kayu manis",
+    "koordinat": [
+      -7.54617,
+      111.14538
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-025",
+    "petani_id": "FRM-2024-025",
+    "komoditas": "Jahe merah",
+    "koordinat": [
+      -7.63633,
+      109.19651
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-026",
+    "petani_id": "FRM-2024-026",
+    "komoditas": "Kencur",
+    "koordinat": [
+      -7.93177,
+      110.18143
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-027",
+    "petani_id": "FRM-2024-027",
+    "komoditas": "Kayu manis",
+    "koordinat": [
+      -7.94312,
+      109.81314
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-028",
+    "petani_id": "FRM-2024-028",
+    "komoditas": "Pala",
+    "koordinat": [
+      -7.06877,
+      111.77983
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-029",
+    "petani_id": "FRM-2024-029",
+    "komoditas": "Jahe merah",
+    "koordinat": [
+      -7.287,
+      110.20294
+    ],
+    "metode": "Organik"
+  },
+  {
+    "kebun_id": "KBN-030",
+    "petani_id": "FRM-2024-030",
+    "komoditas": "Temulawak",
+    "koordinat": [
+      -6.90309,
+      111.74348
+    ],
+    "metode": "Organik"
+  }
+]

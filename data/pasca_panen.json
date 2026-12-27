@@ -1,0 +1,242 @@
+[
+  {
+    "pasca_panen_id": "PHV-2024-001",
+    "panen_id": "HRV-2024-001",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 50.0,
+    "durasi_jam": 22,
+    "berat_kering_kg": 132.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-002",
+    "panen_id": "HRV-2024-002",
+    "metode_pengeringan": "Solar dryer",
+    "suhu_c": 50.0,
+    "durasi_jam": 51,
+    "berat_kering_kg": 187.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-003",
+    "panen_id": "HRV-2024-003",
+    "metode_pengeringan": "Solar dryer",
+    "suhu_c": 40.0,
+    "durasi_jam": 54,
+    "berat_kering_kg": 161.5
+  },
+  {
+    "pasca_panen_id": "PHV-2024-004",
+    "panen_id": "HRV-2024-004",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 40.0,
+    "durasi_jam": 72,
+    "berat_kering_kg": 54.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-005",
+    "panen_id": "HRV-2024-005",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 40.0,
+    "durasi_jam": 68,
+    "berat_kering_kg": 47.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-006",
+    "panen_id": "HRV-2024-006",
+    "metode_pengeringan": "Solar dryer",
+    "suhu_c": 45.0,
+    "durasi_jam": 29,
+    "berat_kering_kg": 92.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-007",
+    "panen_id": "HRV-2024-007",
+    "metode_pengeringan": "Solar dryer",
+    "suhu_c": 45.0,
+    "durasi_jam": 57,
+    "berat_kering_kg": 107.5
+  },
+  {
+    "pasca_panen_id": "PHV-2024-008",
+    "panen_id": "HRV-2024-008",
+    "metode_pengeringan": "Oven",
+    "suhu_c": 50.0,
+    "durasi_jam": 44,
+    "berat_kering_kg": 145.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-009",
+    "panen_id": "HRV-2024-009",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 40.0,
+    "durasi_jam": 17,
+    "berat_kering_kg": 182.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-010",
+    "panen_id": "HRV-2024-010",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 50.0,
+    "durasi_jam": 14,
+    "berat_kering_kg": 20.5
+  },
+  {
+    "pasca_panen_id": "PHV-2024-011",
+    "panen_id": "HRV-2024-011",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 45.0,
+    "durasi_jam": 52,
+    "berat_kering_kg": 87.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-012",
+    "panen_id": "HRV-2024-012",
+    "metode_pengeringan": "Oven",
+    "suhu_c": 55.0,
+    "durasi_jam": 47,
+    "berat_kering_kg": 129.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-013",
+    "panen_id": "HRV-2024-013",
+    "metode_pengeringan": "Solar dryer",
+    "suhu_c": 40.0,
+    "durasi_jam": 19,
+    "berat_kering_kg": 39.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-014",
+    "panen_id": "HRV-2024-014",
+    "metode_pengeringan": "Solar dryer",
+    "suhu_c": 45.0,
+    "durasi_jam": 46,
+    "berat_kering_kg": 29.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-015",
+    "panen_id": "HRV-2024-015",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 45.0,
+    "durasi_jam": 39,
+    "berat_kering_kg": 52.5
+  },
+  {
+    "pasca_panen_id": "PHV-2024-016",
+    "panen_id": "HRV-2024-016",
+    "metode_pengeringan": "Oven",
+    "suhu_c": 50.0,
+    "durasi_jam": 35,
+    "berat_kering_kg": 30.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-017",
+    "panen_id": "HRV-2024-017",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 45.0,
+    "durasi_jam": 55,
+    "berat_kering_kg": 83.5
+  },
+  {
+    "pasca_panen_id": "PHV-2024-018",
+    "panen_id": "HRV-2024-018",
+    "metode_pengeringan": "Solar dryer",
+    "suhu_c": 40.0,
+    "durasi_jam": 34,
+    "berat_kering_kg": 163.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-019",
+    "panen_id": "HRV-2024-019",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 45.0,
+    "durasi_jam": 71,
+    "berat_kering_kg": 80.5
+  },
+  {
+    "pasca_panen_id": "PHV-2024-020",
+    "panen_id": "HRV-2024-020",
+    "metode_pengeringan": "Oven",
+    "suhu_c": 45.0,
+    "durasi_jam": 68,
+    "berat_kering_kg": 125.5
+  },
+  {
+    "pasca_panen_id": "PHV-2024-021",
+    "panen_id": "HRV-2024-021",
+    "metode_pengeringan": "Oven",
+    "suhu_c": 45.0,
+    "durasi_jam": 59,
+    "berat_kering_kg": 105.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-022",
+    "panen_id": "HRV-2024-022",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 45.0,
+    "durasi_jam": 29,
+    "berat_kering_kg": 60.5
+  },
+  {
+    "pasca_panen_id": "PHV-2024-023",
+    "panen_id": "HRV-2024-023",
+    "metode_pengeringan": "Solar dryer",
+    "suhu_c": 40.0,
+    "durasi_jam": 36,
+    "berat_kering_kg": 29.5
+  },
+  {
+    "pasca_panen_id": "PHV-2024-024",
+    "panen_id": "HRV-2024-024",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 45.0,
+    "durasi_jam": 24,
+    "berat_kering_kg": 137.5
+  },
+  {
+    "pasca_panen_id": "PHV-2024-025",
+    "panen_id": "HRV-2024-025",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 50.0,
+    "durasi_jam": 64,
+    "berat_kering_kg": 78.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-026",
+    "panen_id": "HRV-2024-026",
+    "metode_pengeringan": "Oven",
+    "suhu_c": 40.0,
+    "durasi_jam": 54,
+    "berat_kering_kg": 69.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-027",
+    "panen_id": "HRV-2024-027",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 50.0,
+    "durasi_jam": 29,
+    "berat_kering_kg": 37.5
+  },
+  {
+    "pasca_panen_id": "PHV-2024-028",
+    "panen_id": "HRV-2024-028",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 50.0,
+    "durasi_jam": 53,
+    "berat_kering_kg": 150.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-029",
+    "panen_id": "HRV-2024-029",
+    "metode_pengeringan": "Matahari",
+    "suhu_c": 50.0,
+    "durasi_jam": 72,
+    "berat_kering_kg": 27.0
+  },
+  {
+    "pasca_panen_id": "PHV-2024-030",
+    "panen_id": "HRV-2024-030",
+    "metode_pengeringan": "Oven",
+    "suhu_c": 50.0,
+    "durasi_jam": 23,
+    "berat_kering_kg": 168.5
+  }
+]
